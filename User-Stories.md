@@ -99,6 +99,3 @@
 * As a logged in user, I want to be able to delete my product listings by clicking a Delete button that appears next to products on the '/shops/:shop-id' page of a shop that I own.
       * So that when I want to remove an item from my shop, I can easily delete it.
 
-## Shops
-
-## Shopping Cart

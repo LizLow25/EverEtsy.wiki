@@ -43,8 +43,8 @@
 ### Create a Shop
 
 * As a logged in user, I want to be able to create a shop where I can sell my products.
- * When I am logged in, there is a shop manager icon in the navbar that I can click that takes me to a '/shops/:shop-id' page.
-   * If I have not yet set up a shop, there is a button on this page labeled "Get Started" that prompts a modal with a form that lets me create my shop.
+ * When I am logged in, there is a shop manager icon in the navbar that I can click that takes me to a '/shops/manage' page.
+   * If I have not yet set up a shop, there is a button on this page labeled "Open a shop" that prompts a modal with a form that lets me create my shop.
    * Upon form submission, the modal closes and my new shop details are visible.
      * Now I am able to personalize my shop and list the products I'd like to sell.
 
@@ -57,12 +57,12 @@
 ### Updating a Shop
 
  * As a logged in user and owner of a shop, I want to be able to update my shop information including name and description.
-  * When I'm on the '/shops/:shop-id' page of the shop that I own, there will be a button I can click that will prompt the opening of a modal with an update form.
+  * When I'm on the '/shops/manage' page of the shop that I own, there will be a button I can click that will prompt the opening of a modal with an update form.
     * This lets me change details about my shop to help market my products.
 
 ### Deleting a Shop
  * As a logged in user and owner of a shop, I want to be able to delete my shop and all associated data.
-  * When I'm on the '/shops/:shop-id' page of the shop that I own, there will be a button I can click that will delete all information about my shop
+  * When I'm on the '/shops/manage' page of the shop that I own, there will be a button I can click that will delete all information about my shop
    * This lets me delete my shop when I no longer wish to sell on EverEtsy.
 
 
@@ -71,8 +71,8 @@
 ### Create Products
 
 * As a logged in user, I want to be able to post new products in my shop.
-  * When I'm on the '/shops/:shop-id' page of a shop that I own, there will be a link to a `/new-product` page.
-    * Here I can fill out a form with a name for my product, a price, and a product description. I can also upload a product image.
+  * When I'm on the '/shops/manage' page and I have created a shop, there will be a button labeled 'Stock your shop' that will open a modal.
+    * Here I can fill out a form with a name for my product, a price, and product details. I can also upload a product image.
       * So that I can add my product to my online shop and it can be viewed and purchased by others.
 
 ### Viewing Products
@@ -90,12 +90,11 @@
 
 ### Updating Products
 
-* As a logged in user, I want to be able to edit the products offered by my store by clicking an Edit button that appears next to products on the '/shops/:shop-id' page of a shop that I own.
-    * I can click "Edit" to make permanent changes to products I have posted.
+* As a logged in user, I want to be able to edit the products offered by my store by clicking an 'Update product' button that appears next to products on the '/shops/manage' page of a shop that I own.
       * So that I can fix any errors I make when posting my products.
 
 ### Deleting Products
 
-* As a logged in user, I want to be able to delete my product listings by clicking a Delete button that appears next to products on the '/shops/:shop-id' page of a shop that I own.
+* As a logged in user, I want to be able to delete my product listings by clicking a 'Delete product' button that appears next to products on the '/shops/manage' page of a shop that I own.
       * So that when I want to remove an item from my shop, I can easily delete it.
 
